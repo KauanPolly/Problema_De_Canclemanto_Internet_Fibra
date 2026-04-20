@@ -43,4 +43,4 @@ Após a modelagem e análise dos dados, os seguintes pontos foram identificados 
 
 ---
 
-**Desenvolvido por [Seu Nome/Kauan]** *Conectando dados a decisões estratégicas.*
+**Desenvolvido por [KauanPolly]** *Conectando dados a decisões estratégicas.*

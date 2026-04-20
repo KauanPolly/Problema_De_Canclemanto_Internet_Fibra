@@ -39,7 +39,7 @@ Após a modelagem e análise dos dados, os seguintes pontos foram identificados 
 ## 📂 Como visualizar o projeto
 1.  Baixe o arquivo `.pbix` presente neste repositório.
 2.  Abra o arquivo no **Power BI Desktop**.
-3.  (Opcional) O dataset original em CSV também está disponível na pasta `/data`.
+3.  (Opcional) O dataset original em CSV também está disponível no arquivo .zip.
 
 ---
 
